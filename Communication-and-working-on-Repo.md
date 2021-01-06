@@ -1,4 +1,3 @@
-# Communication and working on Repo
 
 ## Communication between group members.
 
