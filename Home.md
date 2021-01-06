@@ -12,4 +12,4 @@ Here you can find documentation and everything you need to develop the game!
 
 * [Communication and working on Repo](https://github.com/TheIceTube/IceTube/wiki/Communication-and-working-on-Repo)
 
-* [Sprint Delivery presentations](https://github.com/TheIceTube/IceTube/wiki/Communication-and-working-on-Repo)
+* [Sprint Delivery presentations](https://github.com/TheIceTube/IceTube/wiki/Sprint-Delivery-presentations)
