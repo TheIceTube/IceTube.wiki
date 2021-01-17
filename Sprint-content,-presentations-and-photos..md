@@ -1,6 +1,6 @@
 # Sprint 1.
 ## During the sprint.
-![](https://imgur.com/XvHRaCi)
+![](https://ibb.co/DG1r062)
 
 ## Result of the sprint
 
