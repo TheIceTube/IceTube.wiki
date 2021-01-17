@@ -8,10 +8,10 @@ Here you can find documentation and everything you need to develop the game!
 ## Content
 * [Development environment setup, to edit the code](https://github.com/TheIceTube/IceTube/wiki/Development)
 
+* [Sprint content, presentations and photos](https://github.com/TheIceTube/IceTube/wiki/Sprint-content,-presentations-and-photos.)
+
 * [Game initial prot.](https://github.com/TheIceTube/IceTube/wiki/Game-intial-prototype)
 
 * [Communication and working on Repo](https://github.com/TheIceTube/IceTube/wiki/Communication-and-working-on-Repo)
 
 * [Sprint Delivery presentations](https://github.com/TheIceTube/IceTube/wiki/Sprint-Delivery-presentations)
-
-* [Sprint content, presentations and photos](https://github.com/TheIceTube/IceTube/wiki/Sprint-content,-presentations-and-photos.)
