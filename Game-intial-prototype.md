@@ -1,4 +1,7 @@
-# The first initial prototype of the game.
+# Paper prototype of the game.
+
+
+# The first initial prototype of the game's UI.
 
 One of the first prototypes of the game can be found on this site.
 ```
