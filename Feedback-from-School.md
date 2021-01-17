@@ -1,4 +1,9 @@
-## Feedback
+## Feedback - First time at school
+
+* Game looks good and its fun.
+
+
+## Feedback - Online with children
 
 * Game looks good and its fun.
 * They think that the multiplayer is a fun Idea.
