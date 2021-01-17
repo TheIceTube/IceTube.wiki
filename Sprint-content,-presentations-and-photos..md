@@ -11,7 +11,8 @@
 
 ## Result of the sprint
 ### Paper game
-
+![](https://i.ibb.co/b6Pp37c/IMG-1358.jpg)
+![](https://i.ibb.co/Bj090XG/IMG-1357-1.jpg)
 # Sprint 2.
 ## During the sprint.
 ###  Version 1.
