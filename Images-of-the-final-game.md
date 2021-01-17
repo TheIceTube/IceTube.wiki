@@ -1,10 +1,33 @@
 # Game and how it works
 
 ## Start 
+
+Press the button "Start to start the game."
+
 ![](https://i.ibb.co/wpVxNfL/final-1.png)
 ## Comics
+
+This is a comics screen that tells a story about how 2  bored penguins
+managed to bring light into the boring life of the penguins.
+
+They decided to tell the penguin population about what is happening in the human world.
+But the human world has a lot of fake news and they're task is to avoid them and publish and tell 
+penguins about real news. 
+
+You can press next to skip comics! 
+
 ![](https://i.ibb.co/QdWCmqF/final-2.png)
 ## Game screen
+
+Your task and the goal of the game is to collect fishes.
+
+But you also have to be relevent, watch the bar. In order to keep your revelence 
+up, publish news to the penguin public by pressing on the news. 
+
+Select the right theme of the news according to the icons that are shown in publish screen.
+
+Be aware that there are fake news that you should not publish.
+
 ![](https://i.ibb.co/Z2qKG8C/final-3.png)
 ## Help 
 ![](https://i.ibb.co/xsY950X/final-4.png)
