@@ -6,6 +6,8 @@ positive impact on their lives and teach them something that might be useful lat
 Here you can find documentation and everything you need to develop the game!
 
 ## Content
+*[How game works] (https://github.com/TheIceTube/IceTube/wiki/Images-of-the-final-game)
+
 * [Development environment setup, to edit the code](https://github.com/TheIceTube/IceTube/wiki/Development)
 
 * [Sprint content, presentations and photos](https://github.com/TheIceTube/IceTube/wiki/Sprint-content,-presentations-and-photos.)
