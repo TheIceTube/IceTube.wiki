@@ -1,6 +1,7 @@
 ## Feedback - First time at school
 
-* Game looks good and its fun.
+* The game was cool and fun to play on the paper.
+* We could add shop to the game, by it will make it more fun.
 
 
 ## Feedback - Online with children
