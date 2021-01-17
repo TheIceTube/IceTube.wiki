@@ -6,7 +6,7 @@ positive impact on their lives and teach them something that might be useful lat
 Here you can find documentation and everything you need to develop the game!
 
 ## Content
-* [How game works](https://github.com/TheIceTube/IceTube/wiki/Images-of-the-final-game)
+* [How game works](https://github.com/TheIceTube/IceTube/wiki/How-does-the-game-work-(Diagram))
 
 * [Development environment setup, to edit the code](https://github.com/TheIceTube/IceTube/wiki/Development)
 
