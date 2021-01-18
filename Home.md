@@ -14,7 +14,7 @@ Here you can find documentation and everything you need to develop the game!
 
 * [Game initial prot.](https://github.com/TheIceTube/IceTube/wiki/Game-intial-prototype)
 
-* [Children feedback](https://github.com/TheIceTube/IceTube/wiki/Feedback-from-School)
+* [Children feedback](https://github.com/TheIceTube/IceTube/wiki/Kids'-Feedback)
 
 * [Communication and working on Repo](https://github.com/TheIceTube/IceTube/wiki/Communication-and-working-on-Repo)
 
