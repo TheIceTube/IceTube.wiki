@@ -53,4 +53,4 @@
 ## Result of the sprint
 ### Final game
 
-[Link to final games](https://github.com/TheIceTube/IceTube/wiki/Images-of-the-final-game)
+[Link to the final game!](https://github.com/TheIceTube/IceTube/wiki/Images-of-the-final-game)
