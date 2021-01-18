@@ -1,6 +1,6 @@
 ### Welcome to the IceTube wiki!
 
-Our goal is to create fun and entertaining game for children, that could leave some 
+Our goal is to create a fun and entertaining game for children, that could leave some 
 positive impact on their lives and teach them something that might be useful later in life.
 
 Here you can find documentation and everything you need to develop the game!
